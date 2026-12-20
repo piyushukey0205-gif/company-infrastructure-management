@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets and real environment files (never commit)
+.env
+*.env
+!*.env.example
+*.key
+*.pem
+
+# Logs and temporary files
+*.log
+*.swp
+*~
+.DS_Store
