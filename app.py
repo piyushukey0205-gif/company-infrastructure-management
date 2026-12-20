@@ -78,7 +78,7 @@ def about():
         "About - " + APP_NAME,
         "About Us",
         "This project demonstrates server preparation, deployment, security, "
-        "monitoring and automation for the DevOps 1 End-Term Project (STDE202) at Vijaybhoomi University.",
+        "monitoring and automation for a company web application developed as the DevOps 1 End-Term Project (STDE202) at Vijaybhoomi University.",
     )
 
 
