@@ -73,7 +73,7 @@ In layer terms: the Application layer carries HTTP and DNS, the Transport layer 
 The repository was created with `git init`, the author identity was set with `git config` (Piyush Ukey), and a `.gitignore` keeps the virtual environment, logs and secrets out of Git. Nine commits follow the build order (repository skeleton, Flask app, requirements, systemd service, Nginx config, monitoring script, cron schedule, environment template, setup script). Two feature branches were created from the same commit: `feature/about-page-update` and `feature/about-page-details`. Both changed the same line of `app.py`, which produced a real merge conflict after the first pull request was merged. The conflict was resolved by combining both messages, checking that no conflict markers remained, checking the Python syntax, committing the merge and pushing; the steps are documented in `docs/git-workflow.md`. Later commits add the final documentation, and the release `v1.0` was tagged with `git tag -a`.
 - Repository: https://github.com/piyushukey0205-gif/Company-Infrastructure-Management
 - Pull request 1: https://github.com/piyushukey0205-gif/Company-Infrastructure-Management/pull/1 - Pull request 2: https://github.com/piyushukey0205-gif/Company-Infrastructure-Management/pull/2
-- Release v1.0: [INSERT LINK]
+- Release v1.0: https://github.com/piyushukey0205-gif/Company-Infrastructure-Management/releases/tag/v1.0
 [INSERT SCREENSHOT: `git log --oneline --graph --all`, both pull requests, the conflict message and the v1.0 release]
 
 ## 10. Troubleshooting
