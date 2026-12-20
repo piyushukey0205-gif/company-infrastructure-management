@@ -1,0 +1,18 @@
+[Unit]
+Description=Company Infrastructure Management Flask App (Gunicorn)
+After=network.target
+
+[Service]
+Type=simple
+User=companyapp
+Group=companyapp
+WorkingDirectory=/opt/company-infrastructure-management
+EnvironmentFile=/etc/company-app/company-app.env
+ExecStart=/opt/company-infrastructure-management/.venv/bin/gunicorn --workers 2 --bind ${APP_HOST}:${APP_PORT} --access-logfile - --error-logfile - app:app
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
