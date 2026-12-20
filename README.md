@@ -40,7 +40,6 @@ company-infrastructure-management/
     ├── architecture.md
     ├── troubleshooting.md
     ├── project-report.md
-    ├── viva-questions.md
     └── git-workflow.md
 
 ## Installation instructions
