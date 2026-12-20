@@ -1,0 +1,5 @@
+# Run the Company App monitoring script every 5 minutes as user companyapp.
+SHELL=/bin/bash
+PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+MAILTO=""
+*/5 * * * * companyapp /opt/company-infrastructure-management/scripts/monitor.sh >/dev/null 2>>/var/log/company-app/monitor-error.log
