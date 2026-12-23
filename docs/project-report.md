@@ -3,7 +3,7 @@
 **Course:** DevOps 1 (STDE202) - End-Term Project
 **University:** Vijaybhoomi University
 **Student:** Piyush Ukey
-**Environment:** Ubuntu 24.04 (replace this line if you used a different VM or server)
+**Environment:** Ubuntu 26.04.1 LTS on WSL2
 
 ---
 

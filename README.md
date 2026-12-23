@@ -43,7 +43,7 @@ company-infrastructure-management/
     └── git-workflow.md
 
 ## Installation instructions
-Requirements: Ubuntu 22.04 or 24.04 with systemd, sudo access and internet.
+Requirements: Ubuntu 22.04, 24.04 or 26.04 with systemd, sudo access and internet.
 ```bash
 git clone https://github.com/piyushukey0205-gif/Company-Infrastructure-Management.git
 cd Company-Infrastructure-Management
@@ -102,7 +102,7 @@ Typical problems: 502 Bad Gateway (app stopped), Nginx configuration errors, per
 `main` is always deployable. Feature work happens on `feature/<name>` branches and reaches `main` through GitHub Pull Requests (merge commit); documentation-only commits were made directly on `main`. Commit messages use `type: description` (`feat`, `fix`, `docs`, `build`, `chore`, `merge`). The merge conflict that was created and resolved is documented in [docs/git-workflow.md](docs/git-workflow.md). The first release is tagged `v1.0`.
 
 ## How to reproduce the project
-1. Use a fresh Ubuntu 22.04 or 24.04 machine with systemd.
+1. Use a fresh Ubuntu 22.04, 24.04 or 26.04 machine with systemd.
 2. `git clone https://github.com/piyushukey0205-gif/Company-Infrastructure-Management.git`
 3. `cd Company-Infrastructure-Management && sudo ./setup.sh`
 4. Expect `SETUP COMPLETE: all checks passed.`

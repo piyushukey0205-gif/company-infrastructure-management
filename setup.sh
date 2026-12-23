@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # ------------------------------------------------------------------
 # setup.sh - Reproducible setup of the Company Infrastructure
-# Management project on a fresh Ubuntu server (22.04 / 24.04).
+# Management project on a fresh Ubuntu server (22.04 / 24.04 / 26.04).
 #
 # Usage:    sudo ./setup.sh
 # Optional: sudo SKIP_FIREWALL=1 ./setup.sh   (skip UFW configuration)
