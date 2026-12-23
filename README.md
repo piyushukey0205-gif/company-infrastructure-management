@@ -80,11 +80,11 @@ The setup script contains Ubuntu version guidance, but this README records the e
 
 Run these commands in the Ubuntu terminal:
 
-<<<<<<< HEAD
+
 ## Installation instructions
 Requirements: Ubuntu 22.04, 24.04 or 26.04 with systemd, sudo access and internet.
-=======
->>>>>>> 69b6939 (docs: update project documentation and Ubuntu environment)
+
+
 ```bash
 git clone https://github.com/piyushukey0205-gif/company-infrastructure-management.git
 cd company-infrastructure-management
